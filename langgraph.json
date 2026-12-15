@@ -1,0 +1,12 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "testcase_agent": {
+      "path": "./langchain_demo/zhipu_tool_demo.py:agent"
+    },
+    "test_case_agent": {
+      "path": "./src/agents/test_case_agent.py:test_case_agent"
+    }
+  },
+  "env": ".env"
+}

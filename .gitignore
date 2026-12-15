@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv/
+venv/
+
+# Node / Next.js 依赖与构建产物
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# 环境变量与本地配置
+.env
+.env.local
+.env.*.local
+
+# 运行时数据
+.langgraph_api/

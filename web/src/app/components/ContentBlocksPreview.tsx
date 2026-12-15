@@ -1,0 +1,34 @@
+// D:\AI\PythonProject1\web\src\app\components\ContentBlocksPreview.tsx
+import React from "react";
+import { MultimodalPreview } from "./MultimodalPreview";
+import { cn } from "@/lib/utils";
+import { ContentBlock } from "@langchain/core/messages";
+
+interface ContentBlocksPreviewProps {
+  blocks: ContentBlock.Multimodal.Data[];
+  onRemove: (idx: number) => void;
+  size?: "sm" | "md" | "lg";
+  className?: string;
+}
+
+export const ContentBlocksPreview: React.FC<ContentBlocksPreviewProps> = ({
+  blocks,
+  onRemove,
+  size = "md",
+  className,
+}) => {
+  if (!blocks.length) return null;
+  return (
+    <div className={cn("flex flex-wrap gap-2 px-[18px] pt-2 pb-0", className)}>
+      {blocks.map((block, idx) => (
+        <MultimodalPreview
+          key={idx}
+          block={block}
+          removable
+          onRemove={() => onRemove(idx)}
+          size={size}
+        />
+      ))}
+    </div>
+  );
+};
