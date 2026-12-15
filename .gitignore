@@ -25,3 +25,8 @@ out/
 
 # 运行时数据
 .langgraph_api/
+
+# IDE 个人配置
+.idea/
+.vscode/
+*.iml
